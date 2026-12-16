@@ -76,7 +76,7 @@ EOT
         v.source == null || (contains(["DeviceConnectionStateEvents", "DeviceJobLifecycleEvents", "DeviceLifecycleEvents", "DeviceMessages", "DigitalTwinChangeEvents", "Invalid", "TwinChangeEvents"], v.source))
       )
     ])
-    error_message = "must be one of: DeviceConnectionStateEvents, DeviceJobLifecycleEvents, DeviceLifecycleEvents, DeviceMessages, DigitalTwinChangeEvents, Invalid, TwinChangeEvents"
+    error_message = "must be one of: \"DeviceConnectionStateEvents\", \"DeviceJobLifecycleEvents\", \"DeviceLifecycleEvents\", \"DeviceMessages\", \"DigitalTwinChangeEvents\", \"Invalid\", \"TwinChangeEvents\""
   }
   # Note: 1 additional provider-side validator is enforced at apply time but not mirrored as validation{} blocks here (bespoke or non-mechanically-translatable).
 }
